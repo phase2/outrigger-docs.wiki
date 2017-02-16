@@ -6,7 +6,7 @@
 
 {_Longer description of what the image provides._}
 
-For more documentation on how Outrigger images are constructed and how to work with them, please [see the documentation](http://outrigger.readthedocs.io/en/latest/).
+For more documentation on how Outrigger images are constructed and how to work with them, please [see the documentation](http://docs.outrigger.sh/en/latest/).
 
 ## Features
 
