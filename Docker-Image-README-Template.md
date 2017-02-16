@@ -2,7 +2,7 @@
 
 > A short description of the image, same as the Github Repo description.
 
-[![](https://images.microbadger.com/badges/image/outrigger/build.svg)](https://microbadger.com/images/outrigger/build "Get your own image badge on microbadger.com") [![](https://images.microbadger.com/badges/version/outrigger/build.svg)](https://microbadger.com/images/outrigger/build "Get your own version badge on microbadger.com")
+[![](https://images.microbadger.com/badges/version/outrigger/build.svg)](https://microbadger.com/images/outrigger/build "Get your own version badge on microbadger.com") [![](https://images.microbadger.com/badges/image/outrigger/build.svg)](https://microbadger.com/images/outrigger/build "Get your own image badge on microbadger.com")
 
 {_Longer description of what the image provides._}
 
@@ -14,7 +14,11 @@ For more documentation on how Outrigger images are constructed and how to work w
 
 ## Environment Variables
 
-Outrigger images use Environment Variables and [confd](https://github.com/kelseyhightower/confd) to templatize a number of Docker environment configurations. These templates are processed on startup. Here are the "tunable" configurations offered by this image.
+Outrigger images use Environment Variables and [confd](https://github.com/kelseyhightower/confd)
+to "templatize" a number of Docker environment configurations. These templates are
+processed on startup with environment variables passed in via the docker run
+command-line or via your docker-compose manifest file. Here are the "tunable"
+configurations offered by this image.
 
 {_Each environment variable might have 1-2 sentences of description. If it needs longer than that, it should probably have a sub-section within Features to elaborate._}
 
