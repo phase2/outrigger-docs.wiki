@@ -6,7 +6,8 @@
 
 {_Longer description of what the image provides._}
 
-For more documentation on how Outrigger images are constructed and how to work with them, please [see the documentation](http://docs.outrigger.sh/en/latest/).
+For more documentation on how Outrigger images are constructed and how to work
+with them, please [see the documentation](http://docs.outrigger.sh/en/latest/).
 
 ## Features
 
@@ -27,7 +28,7 @@ configurations offered by this image.
 
 ## Security Reports
 
-Please email {some email} with security concerns.
+Please email outrigger@phase2technology.com with security concerns.
 
 ## Maintainers
 
