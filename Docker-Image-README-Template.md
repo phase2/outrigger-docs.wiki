@@ -9,6 +9,14 @@
 For more documentation on how Outrigger images are constructed and how to work
 with them, please [see the documentation](http://docs.outrigger.sh/en/latest/).
 
+## Usage Example
+
+{_An example of running the container._}
+
+```
+docker run ...
+```
+
 ## Features
 
 {_List of packages and tools, H3 section breakouts for more detail_}
@@ -25,6 +33,10 @@ configurations offered by this image.
 
 * `NODE_VERSION`: [`4`|`5`|`6`] Defaults to 4.x. Selects the major version of Node to make available to all tools via nvm. The latest minor release as of the image build will be used.
 * `PHP_XDEBUG`: ["true"|"false"] Specify whether the PHP Xdebug extension should be enabled.
+
+## Customization
+
+{_This section should be considered instead as a new documentation page on docs.outrigger.sh, but if for some reason it's simple enough or not timely to do so, add a short section here with the necessary details._}
 
 ## Security Reports
 
