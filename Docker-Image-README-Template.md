@@ -1,7 +1,8 @@
 # Outrigger {Image Name}
 
-> A short description of the image, same as the Github Repo description.
+> {_A short description of the image, same as the Github Repo description._}
 
+{_Badges should all be in one row without carriage returns. Replace the `{name}` with your docker image name._}
 [![](https://images.microbadger.com/badges/version/outrigger/{name}.svg)](https://microbadger.com/images/outrigger/{name} "Get your own version badge on microbadger.com") [![](https://images.microbadger.com/badges/image/outrigger/{name}.svg)](https://microbadger.com/images/outrigger/{name} "Get your own image badge on microbadger.com")
 
 {_Longer description of what the image provides._}
@@ -10,6 +11,7 @@ For more documentation on how Outrigger images are constructed and how to work w
 
 ## Available Versions
 
+{_Keep this as-is, but replace `{name}` with your Docker image name._}
 You can see all images available to pull from Docker Hub via the [Tags page](https://hub.docker.com/r/outrigger/{name}/tags/). Docker tag names that begin with a "change type" word such as task, bug, or feature are available for testing and may be removed at any time.
 
 ## Usage Example
