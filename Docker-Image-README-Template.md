@@ -12,6 +12,7 @@ For more documentation on how Outrigger images are constructed and how to work w
 ## Available Versions
 
 {_Keep this as-is, but replace `{name}` with your Docker image name._}
+
 You can see all images available to pull from Docker Hub via the [Tags page](https://hub.docker.com/r/outrigger/{name}/tags/). Docker tag names that begin with a "change type" word such as task, bug, or feature are available for testing and may be removed at any time.
 
 ## Usage Example
