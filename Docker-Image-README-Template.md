@@ -3,7 +3,8 @@
 > {_A short description of the image, same as the Github Repo description._}
 
 {_Badges should all be in one row without carriage returns. Replace the `{name}` with your docker image name._}
-[![](https://images.microbadger.com/badges/version/outrigger/{name}.svg)](https://microbadger.com/images/outrigger/{name} "Get your own version badge on microbadger.com") [![](https://images.microbadger.com/badges/image/outrigger/{name}.svg)](https://microbadger.com/images/outrigger/{name} "Get your own image badge on microbadger.com")
+
+[![GitHub tag](https://img.shields.io/github/tag/phase2/docker-{name}.svg)](https://github.com/phase2/docker-{name}) [![Docker Stars](https://img.shields.io/docker/stars/outrigger/{name}.svg)](https://hub.docker.com/r/outrigger/{name}) [![Docker Pulls](https://img.shields.io/docker/pulls/outrigger/{name}.svg)](https://hub.docker.com/r/outrigger/{name}) [![](https://images.microbadger.com/badges/image/outrigger/{name}:dev.svg)](https://microbadger.com/images/outrigger/{name}:dev "Get your own image badge on microbadger.com")
 
 {_Longer description of what the image provides._}
 
@@ -50,4 +51,4 @@ Please email outrigger@phase2technology.com with security concerns.
 
 ## Maintainers
 
-[![Phase2 Logo](https://www.phase2technology.com/wp-content/uploads/2015/06/logo-retina.png)](https://www.phase2technology.com)
+[![Phase2 Logo](https://s3.amazonaws.com/phase2.public/logos/phase2-logo.png)](https://www.phase2technology.com)
